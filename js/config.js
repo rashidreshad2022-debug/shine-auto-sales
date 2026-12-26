@@ -1,0 +1,1 @@
+window.SHINE = { email: '', endpoint: '' };
